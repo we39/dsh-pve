@@ -1,6 +1,6 @@
 {
   "name": "dsh-pve",
-  "version": "0.2.2",
+  "version": "0.2.3",
   "description": "Proxmox VE (PVE) control for DeepSeek Harness: inspect and manage nodes, VMs, containers, storage, firewall, cluster, Ceph, HA and access across multiple PVE clusters via the PVE2 JSON API (API Token or username/password auth).",
   "type": "module",
   "main": "index.js",
@@ -30,13 +30,13 @@
     }
   },
   "dependencies": {
-    "@deepseek-ai/schemastery": "~3.18.4"
+    "@deepseek-ai/schemastery": "~3.20.1"
   },
   "peerDependencies": {
-    "@deepseek-ai/dsh-tools": "^0.2.0-rc.1 || ^0.2.1-alpha.0"
+    "@deepseek-ai/dsh-tools": "^0.2.0-rc.1 || ^0.2.1-alpha.0 || ^0.2.2-rc.1 || ^0.2.3-alpha.1 || ^0.3.0-rc.1"
   },
   "devDependencies": {
-    "@deepseek-ai/dsh-tools": "0.2.1-rc.2"
+    "@deepseek-ai/dsh-tools": "0.3.0-rc.3"
   },
   "engines": {
     "node": ">=20.11"
